@@ -1,60 +1,77 @@
 <div align="center">
   <img src="logo.png" alt="Harsh Sticker Logo" width="200" height="200"/>
   <h1>🌟 Harsh Sticker Bot 🌟</h1>
-  <p><b>Advanced Telegram to WhatsApp Sticker Converter</b></p>
-  <p><i>Your ultimate tool for downloading and converting Telegram Stickers directly into WhatsApp, customized for Termux and Android.</i></p>
+  <p><b>Ultimate Telegram to WhatsApp Sticker Converter for Termux</b></p>
+  
+  <a href="https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/android.yml?style=for-the-badge&logo=github&label=APK%20Build" alt="APK Build Status">
+  </a>
 </div>
 
 ---
 
-## ✨ Features
+## 📲 Download Android App
 
-- **Personalized by Default:** Built specially for **Harshu**. WhatsApp sticker packs are created with "Harshu" as the default name. (Changeable in settings!).
-- **Custom Brand:** **Harsh Sticker** Android application tailored with custom branding and logos.
-- **Convert & Download:** Extracts animated & static stickers from Telegram and converts them to WhatsApp format cleanly.
-- **Multiple Fonts & Titles:** Customize pack names with up to 12 different cool fonts and custom pack titles.
-- **Fully Termux Ready:** Python bot optimized to run flawlessly in your Android Termux app.
-- **Smart Split:** Automatically splits large packs so they safely sync with WhatsApp limits (up to 30 animated, 50 static).
+**Harsh Sticker** app is automatically built in the cloud by GitHub. 
 
-## 📥 Components
+👉 **[⬇️ Download HarshSticker APK (Latest Build)](https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/actions/workflows/android.yml)**
 
-This project has two parts:
-1. **Termux Bot (`Termux_Bot/`)** – The Telegram bot that extracts stickers and bundles them into WhatsApp-friendly `.zip` files.
-2. **Harsh Sticker App (`HarshSticker.apk`)** – The Android app to import those downloaded sticker ZIPs straight into your WhatsApp!
+**How to download your APK:**
+1. Click the link above.
+2. Click on the most recent workflow run (the one with the green checkmark ✅).
+3. Scroll down to the **Artifacts** section at the bottom of the page.
+4. Click on **`HarshSticker_APK`** to download the zip file containing your app!
 
 ---
 
-## 🚀 How to Run the Bot on Termux
+## ✨ Advanced Features
 
-1. **Clone the Repo:**
-   ```bash
-   git clone https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT.git
-   cd TELEGRAM-STICKER-BOT/Termux_Bot
-   ```
-
-2. **Run the Installer:**
-   This sets up Python, FFmpeg, and installs all the required modules.
-   ```bash
-   bash install_termux.sh
-   ```
-
-3. **Start the Bot:**
-   ```bash
-   python bot.py
-   ```
-   *Note: On first run, it will prompt you for your `BOT_TOKEN`, `API_ID`, and `API_HASH`.*
+- **👑 Personalized Branding:** Built specially for **Harshu** with custom logos, UI, and default sticker pack names set to "Harshu" (Changeable via settings).
+- **🚀 Highest Sticker Limits:** 
+  - **Static Stickers:** Extracts up to **120 stickers** per pack (Maximum allowed by Telegram API).
+  - **Animated / Video Stickers:** Extracts up to **50 stickers** per pack (Maximum allowed by Telegram API).
+- **💻 Termux Optimized:** Written in Python, perfectly tailored to run 24/7 on your Android Termux app without crashes.
+- **🔤 Font Customization:** Choose from 12 stylish fonts to customize your WhatsApp pack titles.
+- **✂️ Smart Split:** Automatically chunks massive Telegram sticker packs so they can easily sync within WhatsApp's strict size limits.
+- **⚡ Direct WhatsApp Import:** Seamlessly converts Telegram `.webm`/`.tgs`/`.webp` into a `.zip` file that is imported in one click via the Android app.
 
 ---
 
-## 📱 How to Use the Android App
+## 🛠️ How to Run the Bot on Termux
 
-1. Download the `HarshSticker.apk` from the latest release or from the repo.
-2. Install it on your Android device.
-3. Once your Termux bot gives you a `.zip` file from a Telegram link, open the ZIP file using the **Harsh Sticker** app.
-4. Click **"Add to WhatsApp"** to save it!
+Run these exact commands one by one in your Termux application to start your bot:
+
+```bash
+# 1. Update Termux and install git
+pkg update -y && pkg upgrade -y
+pkg install git -y
+
+# 2. Clone your repository
+git clone https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT.git
+
+# 3. Open the bot folder
+cd TELEGRAM-STICKER-BOT/Termux_Bot
+
+# 4. Run the auto-installer (Installs Python, FFmpeg, and dependencies automatically)
+bash install_termux.sh
+
+# 5. Start your Bot!
+python bot.py
+```
+
+> **Note:** On your very first run, the bot will ask for your `BOT_TOKEN`, `API_ID`, and `API_HASH`. Just paste them in, and you are good to go!
 
 ---
 
+## ⚙️ How to Use (Bot + App Workflow)
+
+1. Send any **Telegram Sticker Pack Link** to your bot in Telegram.
+2. The bot will download, convert (Static, Animated, Video), and reply with a clean `.zip` file.
+3. Open the **Harsh Sticker App** on your phone.
+4. Select the `.zip` file you just downloaded from Telegram.
+5. Tap **"Add to WhatsApp"** and enjoy your custom stickers!
+
+---
 <div align="center">
-  <i>Developed and personalized for Harshu.</i>
+  <i>Designed, Developed, and Branded exclusively for <b>Harshu</b>.</i>
 </div>

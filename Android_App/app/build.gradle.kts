@@ -1,16 +1,17 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("org.jetbrains.kotlin.android")
     alias(libs.plugins.kotlin.compose)
 }
 
 android {
     namespace = "com.avishkar.stickpick"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.avishkar.stickpick"
         minSdk = 26
-        targetSdk = 36
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -28,15 +29,17 @@ android {
         }
     }
 
-    // Only include arm64 — covers 95%+ of real devices, drops x86/x86_64 emulator libs
     defaultConfig {
         ndk {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a")
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
     }
     buildFeatures {
         compose = true

@@ -341,10 +341,7 @@ def save_user_settings(user_id, settings):
 
 def resolve_pack_title(user_id, original_title):
     s = get_user_settings(user_id)
-    if s.get("title_mode") == "custom":
-        base = (s.get("custom_name") or "").strip() or DEFAULT_PACK_NAME or original_title
-    else:
-        base = original_title
+    base = (s.get("custom_name") or "").strip() or DEFAULT_PACK_NAME or original_title
     return apply_font(base, s.get("font", "normal"))[:64]
 
 

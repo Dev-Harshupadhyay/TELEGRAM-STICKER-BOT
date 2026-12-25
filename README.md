@@ -10,18 +10,29 @@
 
 ---
 
-## 📲 Direct Download (Android App)
+## 📲 Download Android App (APK)
 
-Get the latest successfully compiled Android application directly from our automated cloud build! 
+Choose your preferred way to download the **Harsh Sticker** Android app:
 
-👉 **[![Download APK](https://img.shields.io/badge/📥_Download_Latest_APK-Click_Here-2ea44f?style=for-the-badge)](https://nightly.link/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/workflows/android/main/HarshSticker_APK.zip)** 👈
+<div align="center">
+  <br/>
+  <a href="https://nightly.link/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/workflows/android/main/HarshSticker_APK.zip">
+    <img src="https://img.shields.io/badge/📥_Direct_Download_(No_Login)-2ea44f?style=for-the-badge&logo=android" alt="Direct Download"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/actions/runs/51709300680/artifacts/17818901767">
+    <img src="https://img.shields.io/badge/📦_GitHub_Artifacts_(Requires_Login)-2b3137?style=for-the-badge&logo=github" alt="GitHub Artifacts"/>
+  </a>
+  <br/><br/>
+</div>
 
-> **💡 How to install:** 
-> 1. Click the button above to download the file.
-> 2. It will download as a `.zip` file. Extract it using your phone's file manager.
-> 3. Inside, you will find the `.apk` file. Tap it to install **Harsh Sticker** on your device.
+> **💡 Installation Guide:**
+> 1. Click a download button above.
+> 2. A `.zip` file will be downloaded to your device.
+> 3. Extract the ZIP file using your phone's File Manager.
+> 4. Tap the extracted `app-debug.apk` file to install the **Harsh Sticker** app.
 
-*(Fallback Link: You can also download it officially from the [GitHub Actions Page](https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/actions/workflows/android.yml). Click the top green checkmark run, scroll down to "Artifacts", and click `HarshSticker_APK`).*
+*(**Note:** The GitHub Artifacts link is specific to the current version. In the future, if you push new updates and the link expires, simply visit the **[Actions Page](https://github.com/Dev-Harshupadhyay/TELEGRAM-STICKER-BOT/actions/workflows/android.yml)**, click on the latest green checkmark build, and download `HarshSticker_APK` from the bottom).*
 
 ---
 

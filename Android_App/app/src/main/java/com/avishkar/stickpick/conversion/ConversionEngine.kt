@@ -73,15 +73,15 @@ class ConversionEngine(context: Context) {
         val commands = listOf(
             "-y -i \"${input.absolutePath}\" " +
                     "-vf \"scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000,fps=10\" " +
-                    "-t 3 -an -loop 0 -quality 50 -compression_level 4 -vcodec libwebp_anim " +
+                    "-t 3 -an -loop 0 -qscale 50 -preset default -threads 4 -compression_level 4 -vcodec libwebp_anim " +
                     "\"${output.absolutePath}\"",
             "-y -i \"${input.absolutePath}\" " +
                     "-vf \"scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000,fps=10\" " +
-                    "-t 3 -an -loop 0 -quality 50 " +
+                    "-t 3 -an -loop 0 -qscale 50 -preset default -threads 4 " +
                     "\"${output.absolutePath}\"",
             "-y -i \"${input.absolutePath}\" " +
                     "-vf \"scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000,fps=5\" " +
-                    "-t 2 -an -loop 0 -quality 30 " +
+                    "-t 2 -an -loop 0 -qscale 30 -preset default -threads 4 " +
                     "\"${output.absolutePath}\""
         )
 
@@ -140,7 +140,7 @@ class ConversionEngine(context: Context) {
     private fun shrinkAnimated(input: File, output: File) {
         val cmd = "-y -i \"${input.absolutePath}\" " +
                 "-vf \"scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000,fps=8\" " +
-                "-t 2 -an -loop 0 -quality 25 -compression_level 6 " +
+                "-t 2 -an -loop 0 -qscale 25 -preset default -threads 4 -compression_level 6 " +
                 "\"${output.absolutePath}\""
         FFmpegKit.execute(cmd)
     }
@@ -159,7 +159,7 @@ class ConversionEngine(context: Context) {
         // Fallback to FFmpeg
         val cmd = "-y -i \"${input.absolutePath}\" " +
                 "-vf \"scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000\" " +
-                "-quality 80 \"${output.absolutePath}\""
+                "-quality 80 -preset fast \"${output.absolutePath}\""
         FFmpegKit.execute(cmd)
     }
 

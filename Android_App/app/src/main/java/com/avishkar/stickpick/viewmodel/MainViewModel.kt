@@ -232,7 +232,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             staticChunks.forEach { chunk ->
                 packIndex++
                 val suffix = "_s$packIndex"
-                saveSinglePack(chunk, suffix, packId, set.title + " (Static)", author, convertedDir, false)
+                saveSinglePack(chunk, suffix, packId, set.title, author, convertedDir, false)
             }
         }
 

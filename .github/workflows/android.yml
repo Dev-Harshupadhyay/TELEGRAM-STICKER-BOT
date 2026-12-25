@@ -33,11 +33,11 @@ jobs:
     - name: Setup Gradle
       uses: gradle/actions/setup-gradle@v3
 
-    - name: Build Debug APK
-      run: ./gradlew assembleDebug --stacktrace
+    - name: Build Signed Release APK
+      run: ./gradlew assembleRelease --stacktrace
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
       with:
         name: HarshSticker_APK
-        path: Android_App/app/build/outputs/apk/debug/app-debug.apk
+        path: Android_App/app/build/outputs/apk/release/*.apk

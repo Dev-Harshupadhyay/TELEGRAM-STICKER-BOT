@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
 }
 
@@ -32,9 +31,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    kotlinOptions {
-        jvmTarget = "17"
-    }
+    // We remove kotlinOptions because Kotlin might be natively configured or it doesn't need jvmTarget 17 explicitly if Java sets it.
+    // Wait, let's keep buildFeatures.
     buildFeatures {
         compose = true
     }
